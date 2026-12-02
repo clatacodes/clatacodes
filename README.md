@@ -5,7 +5,7 @@
 ## 👩🏻‍💻 about me:
 🎓 senior @ tjhsst <br />
 🌀 researching brownian motion in tj comp sys lab<br /> 
-🫧 interested in computer science, public health, & culture <br />
+🫧 interested in computer science, language, business, & culture <br />
 🪼 coding in c++, java/javascript, python, r, html, css, z shell, bash, xml, md, & c
 ## 💫 fav repos
 | name | description |
